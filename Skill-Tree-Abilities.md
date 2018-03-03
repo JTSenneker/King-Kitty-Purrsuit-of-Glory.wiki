@@ -4,7 +4,7 @@ List below all ideas for unlockable abilities (btw the skill tree should be a ca
 * Throw cat toys to distract other cats - other kitties are distracted
 * Hiss - has a chance to spook other kitties
 * Tail - a hypnotic flick of the tail distracts opponents
-* Fury (Patpatpatpat!) - a burst of fury causes kitty to bap an opponent in quick succession
+* Fury (Patpatpatpat!) - a burst of fury causes kitty to bap an opponent repeatedly in quick succession
 * The stare - 
 * Night vision - kitty can see in the darkness
 * Pounce - a homing attack that pins down an opponent
