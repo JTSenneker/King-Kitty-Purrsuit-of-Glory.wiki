@@ -1,4 +1,4 @@
-Prophecy tells that one day a mere kitty will rise up to overthrow the 6 kitty overlords.
+Prophecy tells that one day a mere kitty will rise up to overthrow the 6 cat overlords.
 
 Features:
 * twin-stick combat
