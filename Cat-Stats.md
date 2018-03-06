@@ -10,7 +10,7 @@
 - Health
 - Claws, Friskiness? Damage
 - Laziness(Shooting chips away, beam drains it, Affects speed)
-- Lives (The more lives you have the more hits you can take at zero health)
+- Lives (The more lives you have the more hits you can take at zero health) Could Be health(You have only 9 lives)
 - Cuteness(Effects Aggression?)
 - Fluffyness(Armor)
 -Hairball size(Gives you bigger projectiles)
