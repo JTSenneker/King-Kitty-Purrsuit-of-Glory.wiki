@@ -8,7 +8,9 @@ There are boss cats you have to defeat to level up
 
 Central "Hub" areas with a place to dumb accrued experience. Dumping exp also sets a respawn checkpoint.
 
+Dark souls style leveling up,
 
+Skyrim style thing, the more you shoot the stronger you get.
 
 
 
