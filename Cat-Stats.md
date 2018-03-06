@@ -8,17 +8,12 @@
 **Health -** It's health.<br>
 
 - Health
- - Claws, Friskiness? Damage
- - Laziness(Shooting chips away, beam drains it, Affects speed)
- - Lives (Like 9 lives)
- - Cuteness(Effects Aggression?)
- - Fluffyness(Armor)
-  -Hairball size
-  - Fierceness
-
-Maybe
- -Fire rate possibly related to stamina
+- Claws, Friskiness? Damage
+- Laziness(Shooting chips away, beam drains it, Affects speed)
+- Lives (The more lives you have the more hits you can take at zero health)
+- Cuteness(Effects Aggression?)
+- Fluffyness(Armor)
+-Hairball size(Gives you bigger projectiles)
+- Fierceness(?)
  -How wild you are/ Ferality(How feral a cat you are)/  Wildness(Movement Speed)
-
-NO
-  -Accuracy or as a fake stat
+-Coolness(Gives you a discount at shops)
