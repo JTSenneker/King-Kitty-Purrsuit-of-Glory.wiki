@@ -14,6 +14,6 @@ Skyrim style thing, the more you shoot the stronger you get.
 
 Give them little goals to complete, get a double, get to floor 3, little quests for the player to complete.
 
-
+Player gets more powerful weaopons
 
 
