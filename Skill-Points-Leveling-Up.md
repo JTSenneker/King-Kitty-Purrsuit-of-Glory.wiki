@@ -6,6 +6,8 @@ Shop Buying levels
 
 There are boss cats you have to defeat to level up
 
+Central "Hub" areas with a place to dumb accrued experience. Dumping exp also sets a respawn checkpoint.
+
 
 
 
