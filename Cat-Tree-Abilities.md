@@ -28,5 +28,5 @@ List below all ideas for unlockable abilities (btw the skill tree should be a ca
 * **Scaredy-cat** - a cucumber is tossed down and other cats freak the fuck out
 * **Laser** - Cat legend tells of this demonic power to control and confuse your enemies
 * **Makin' biscuits** - 
-* **Catloaf** -
+* **Catloaf** - Lay down and become a loaf of cat, take reduced damage in this form
 * **Nyancat** - An ultimate attack, kinda silly to be honest
