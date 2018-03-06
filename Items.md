@@ -1,1 +1,7 @@
--Lives
+-Squeeky Toys(Distract Enemies)
+-Catnip(slows down time)
+- Fish(Heals yourself)
+- Mice(Heal yourself a bit less)
+-Cardboard box(Invisibility)
+-Dog mask(Scares enemies)
+-
