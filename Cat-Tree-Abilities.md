@@ -12,7 +12,7 @@ Furrosity - Melee
 * **The stare** - 
 * **Night vision** - kitty can see in the darkness // Don't know if there will be darkness - Maybe
 * **Pounce** - a homing attack that pins down an opponent -- Furrosity
-* **Superjump** - when activated, this ability activates slinky mode (kitty jumps really high, moves quickly) --Furrosity 
+* **Superjump** - when activated, this ability activates slinky mode (kitty jumps really high, moves quickly) --Shared 
 * **Always land on your feet** - kitty gets a boost to luck (which causes projectiles to bend and miss)-- Homing Hairball -Grumpiness(Ability you activate and drains stamina a bunch)
 
 * **Nine lives** - level up this ability to give kitty more lives!//Is a stat
@@ -24,7 +24,7 @@ Furrosity - Melee
 * **Kitty eyes** - this powerful attack stuns enemies for an extended time. so fricken cute - Cuteness ability
 * **Toxoplasmosis / catspaw** - enemies become your puppets (making them fight for you) - Cuteness ability
 * **Power of the Nile Valley** - kitty channels ancient powers to destroy everything on screen - Grumpiness
-* **Cheetah speed** - unlock's kitty's sprint ability// Base ability
+* **Cheetah speed** - unlock's kitty's sprint ability// Shared
 * **Stinkbomb** - a cloud of poisonous gas chokes opponents (someone change kitty's litter!) -Grumpiness(one of the few aoe attacks)
 * **Grapple** - Possibly change to pull ability -- Grumpiness power
 * **MEW MEW MEW** - the cat mews at it's opponent, stunning them (obviously) - Grumpiness
@@ -34,5 +34,5 @@ Furrosity - Melee
 * **Laser** - Cat legend tells of this demonic power to control and confuse your enemies - Grumpiness
 * **Makin' biscuits** - Unsure of what this would be
 * **Catloaf** - Lay down and become a loaf of cat, take reduced damage in this form - Cuteness
-* **Nyancat** - An ultimate attack, kinda silly to be honest -- Final Ability must ascend to the top of tree
+* **Nyancat** - An ultimate attack, kinda silly to be honest -- Final Ability must ascend to the top of tree //shared
 * **Claw Trap** - Furrosity (Lay on your belly and wildly scratch at anything that comes close)
