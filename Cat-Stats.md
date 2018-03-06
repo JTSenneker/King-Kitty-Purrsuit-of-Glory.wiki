@@ -17,3 +17,5 @@
 - Fierceness(?)
  -How wild you are/ Ferality(How feral a cat you are)/  Wildness(Movement Speed)
 -Coolness(Gives you a discount at shops)
+
+Enemy difficulty is measured by their Curiosity (get it, cause curiosity killed the cat LUL)
