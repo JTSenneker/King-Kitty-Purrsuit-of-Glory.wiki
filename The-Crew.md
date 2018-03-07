@@ -5,16 +5,16 @@ Should we change any of these categories or add more?
 * Nick Pattison
 * Andrew Smith-Johnson
 
-## Scripting
+## Programming
 * Nick Pattison
 * Andrew Smith-Johnson
 
-## Level Designers
+## Level Design
 * Nick Pattison
 * Ethan Pattison
 * Collin Pattison
 
-## Modelers & Animators
+## Modeling & Animation
 * Joe Senneker
 
 ## Textures & Material Design
