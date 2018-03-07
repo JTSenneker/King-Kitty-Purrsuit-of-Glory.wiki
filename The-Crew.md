@@ -17,5 +17,11 @@ Should we change any of these categories or add more?
 ## Textures & Material Design
 * Nick Pattison
 
+## Effects (Particles) Design
+* Nick Pattison
+
+## User Interface Design
+* Nick Pattison
+
 ## Sound Design
 * Nick Pattison
