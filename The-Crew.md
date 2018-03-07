@@ -15,7 +15,7 @@ Should we change any of these categories or add more?
 * Collin Pattison
 
 ## Modelers & Animators
-Joe Senneker
+* Joe Senneker
 
 ## Textures & Material Design
 * Nick Pattison
