@@ -4,6 +4,7 @@ Should we change any of these categories or add more?
 ## Gameplay Design
 * Nick Pattison
 * Andrew Smith-Johnson
+* Joe Senneker
 
 ## Programming
 * Nick Pattison
