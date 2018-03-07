@@ -19,6 +19,7 @@ Should we change any of these categories or add more?
 
 ## Textures & Material Design
 * Nick Pattison
+* Mollie Hettinger
 
 ## Effects (Particles) Design
 * Nick Pattison
