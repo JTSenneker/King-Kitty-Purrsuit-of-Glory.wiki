@@ -3,9 +3,11 @@ Should we change any of these categories or add more?
 
 ## Gameplay Design
 * Nick Pattison
+* Andrew Smith-Johnson
 
 ## Scripting
 * Nick Pattison
+* Andrew Smith-Johnson
 
 ## Level Designers
 * Nick Pattison
