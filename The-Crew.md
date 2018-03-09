@@ -9,6 +9,7 @@ Should we change any of these categories or add more?
 ## Programming
 * Nick Pattison
 * Andrew Smith-Johnson
+* Joe Senneker
 
 ## Level Design
 * Nick Pattison
