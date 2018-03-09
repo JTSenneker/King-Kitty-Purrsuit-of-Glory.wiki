@@ -18,10 +18,12 @@ Should we change any of these categories or add more?
 
 ## Modeling & Animation
 * Joe Senneker
+* Bryce Gore
 
 ## Textures & Material Design
 * Nick Pattison
 * Mollie Hettinger
+* Bryce Gore
 
 ## Effects (Particles) Design
 * Nick Pattison
